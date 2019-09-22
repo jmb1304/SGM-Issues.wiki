@@ -1,6 +1,6 @@
 # Main
 * Home
-Change Log
+* Change Log
 # Bills
 * All Bills
 * Bill Detail
