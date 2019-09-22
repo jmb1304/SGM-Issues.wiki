@@ -11,6 +11,7 @@
 * [Poll Management](https://github.com/jmb1304/SGM-Issues/wiki/Poll-Management)
 ## Admin
 * [Users](https://github.com/jmb1304/SGM-Issues/wiki/Users)
+* [User Roles](https://github.com/jmb1304/SGM-Issues/wiki/User-Roles)
 * [Comments](https://github.com/jmb1304/SGM-Issues/wiki/Comments)
 * [Audit Log](https://github.com/jmb1304/SGM-Issues/wiki/Audit-Log)
 * [Organization Settings](https://github.com/jmb1304/SGM-Issues/wiki/Organization-Settings)
