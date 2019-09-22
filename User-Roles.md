@@ -1,3 +1,4 @@
+**_Excluding Disabled Role,_ all roles can edit bills where they are the introducer.**
 # User
 * View Public Bills
 * View Bill Queues
