@@ -16,7 +16,11 @@ Each new user created will have default permissions (User Role).
 By default, users with the disabled role are not shown on this page. Click the button to show them.
 
 # Merge User
-This page allows you to merge the data from one user with another user. It will change the following data:
+This page allows you to merge the data from one user with another user.
+
+_**Warning! This operation is not reversible.**_
+
+The following data will be changed by this operation:
 * Bill Introducer
 * Bill Change User
 * Comment Poster
