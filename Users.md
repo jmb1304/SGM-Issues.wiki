@@ -14,3 +14,16 @@ Each new user created will have default permissions (User Role).
 
 ## Show Disabled Users
 By default, users with the disabled role are not shown on this page. Click the button to show them.
+
+# Merge User
+This page allows you to merge the data from one user with another user. It will change the following data:
+* Bill Introducer
+* Bill Change User
+* Comment Poster
+* Poll Created User
+
+## Source User
+This is the user to take all the data from. After this operation, all data will be transferred from this user.
+
+## Target User
+The selected user will be set as the user for all fields listed above.
